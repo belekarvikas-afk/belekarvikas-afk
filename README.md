@@ -1,116 +1,164 @@
-# 👋 Hi, I'm Vikas Belekar
+# Vikas Belekar
+### DevOps & DevSecOps Engineer | 5+ Years of Experience
 
-### DevOps Engineer | DevSecOps | Cloud Infrastructure | Kubernetes
+Building secure, scalable, and automated cloud infrastructure with a strong focus on Microsoft Azure, Infrastructure as Code, CI/CD automation, containerization, and DevSecOps practices.
 
-**Building, Automating, Securing and Scaling Cloud-Native Infrastructure.**
-
-I am an experienced DevOps and Cloud Engineer focused on designing, implementing and managing real-world infrastructure and automation workflows.
-
-My work revolves around Infrastructure as Code, CI/CD automation, cloud infrastructure management, container orchestration and integrating security throughout the software delivery lifecycle.
-
-I enjoy solving infrastructure challenges, automating repetitive operations and building reliable, scalable and secure deployment environments.
+I work across cloud infrastructure, deployment automation, infrastructure provisioning, and secure software delivery. I enjoy solving engineering problems, improving deployment workflows, and implementing practical solutions through real-world projects and hands-on labs.
 
 ---
 
-## 🚀 Technical Expertise
+## 👨‍💻 About Me
 
-| Domain | Technologies |
-|---|---|
-| Cloud Platforms | Microsoft Azure |
-| Infrastructure as Code | Terraform |
-| CI/CD | Azure DevOps, YAML Pipelines, GitHub Actions |
-| Containers | Docker |
-| Container Orchestration | Kubernetes |
-| Version Control | Git, GitHub |
-| Operating Systems | Linux, Windows |
-| Scripting | Bash, PowerShell |
-| DevSecOps | SAST, DAST, SCA, Secret Scanning |
-| Security | Infrastructure Security, Container Security |
-| Monitoring | Azure Monitor, Log Analytics |
+- 5+ years of relevant professional experience.
+- Focused on DevOps Engineering, DevSecOps, and Cloud Infrastructure.
+- Working with Microsoft Azure and Infrastructure as Code using Terraform.
+- Building and managing CI/CD workflows using Azure DevOps.
+- Hands-on experience with Docker, Kubernetes, Linux, Git, and GitHub.
+- Interested in integrating security practices into development and deployment pipelines.
+- Building reusable infrastructure, automated workflows, and production-oriented solutions.
+- Continuously improving engineering practices through practical implementation and experimentation.
 
 ---
 
-## ☁️ Cloud & DevOps Engineering
+## 🛠️ Technical Skills & Expertise
 
-- Designing and managing Azure cloud infrastructure.
-- Implementing Infrastructure as Code using Terraform.
-- Automating infrastructure provisioning and configuration.
-- Developing CI/CD pipelines using Azure DevOps YAML.
-- Managing Terraform remote state and backend configurations.
-- Implementing Docker-based application workflows.
-- Working with Kubernetes deployments and container orchestration.
-- Integrating security scanning into CI/CD pipelines.
-- Troubleshooting infrastructure, deployment and authorization issues.
+### ☁️ Cloud Platforms
+- Microsoft Azure
+- Azure Virtual Network (VNet)
+- Subnets, Network Security Groups (NSG)
+- Virtual Machines
+- Azure Storage Accounts
+- Azure Resource Management
+- Azure Networking
 
-## 🔐 DevSecOps Practices
+### ⚙️ Infrastructure as Code
+- Terraform
+- Terraform Modules
+- Variables and Outputs
+- Remote State Management
+- Infrastructure Provisioning
+- Reusable Infrastructure Architecture
 
-- **SAST:** Static Application Security Testing.
-- **DAST:** Dynamic Application Security Testing.
-- **SCA:** Software Composition Analysis.
-- **Container Security:** Image vulnerability scanning.
-- **Secret Detection:** Preventing credential exposure.
-- **IaC Security:** Identifying infrastructure misconfigurations.
-- **CI/CD Security:** Integrating security checks into delivery pipelines.
+### 🔄 CI/CD & Automation
+- Azure DevOps
+- Azure Pipelines
+- YAML Pipelines
+- GitHub
+- Git
+- CI/CD Automation
+- Build and Release Pipelines
+- Deployment Automation
+
+### 🐳 Containers & Orchestration
+- Docker
+- Docker Images and Containers
+- Containerization
+- Kubernetes
+- Container Orchestration
+
+### 🔐 DevSecOps & Security
+- DevSecOps Practices
+- SAST – Static Application Security Testing
+- SCA – Software Composition Analysis
+- DAST – Dynamic Application Security Testing
+- Secure CI/CD Practices
+- Infrastructure Security
+- Secrets Management
+- Security Integration in CI/CD Pipelines
+
+### 🐧 Operating Systems & Scripting
+- Linux
+- Windows
+- Bash
+- PowerShell
 
 ---
 
 ## 🏗️ Featured Projects
 
-### 1. Azure Infrastructure Automation with Terraform
-Automating Azure infrastructure provisioning using reusable Terraform modules, environment-based configurations and remote state management.
+### 1. DevOps Master Journey
 
-### 2. Azure DevOps CI/CD Pipeline
-Building YAML-based pipelines for Terraform initialization, validation, planning and infrastructure deployment.
+A practical DevOps engineering repository covering cloud, automation, infrastructure, containers, and CI/CD concepts.
 
-### 3. Kubernetes & Container Orchestration
-Working with containerized applications, Kubernetes deployments, services and cloud-native infrastructure.
+**Technologies:** Azure | Terraform | Docker | Kubernetes | Linux | Ansible | CI/CD
 
-### 4. DevSecOps Implementation
-Exploring security integration across source code, dependencies, containers and infrastructure.
+🔗 [View Project Repository](https://github.com/belekarvikas-afk/DevOps-Master-Journey)
 
----
+### 2. Terraform Practice & Azure DevOps
 
-## 🛠️ Technology Stack
+Infrastructure as Code practice with Terraform and Azure DevOps YAML pipeline implementation.
 
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+**Technologies:** Terraform | Microsoft Azure | Azure DevOps | YAML | Git
 
----
+🔗 [View Project Repository](https://github.com/belekarvikas-afk/terraform-practice)
 
-## 📂 My GitHub Projects
+### 3. Azure Cloud Infrastructure Projects
 
-- [DevOps Master Journey](https://github.com/belekarvikas-afk/DevOps-Master-Journey)
-- [Terraform Practice](https://github.com/belekarvikas-afk/terraform-practice)
-- [Git & GitHub Practices](https://github.com/belekarvikas-afk/git_github_practices)
+Hands-on cloud infrastructure implementation, including Azure networking, resource provisioning, and infrastructure architecture.
+
+**Focus Areas:**
+- Hub and Spoke Network Architecture
+- Virtual Network and VNet Peering
+- Subnet and Network Security Configuration
+- Terraform-based Infrastructure Provisioning
+
+🔗 [Explore My GitHub Repositories](https://github.com/belekarvikas-afk?tab=repositories)
 
 ---
 
-## 📈 My Engineering Focus
+## 🔒 DevSecOps Engineering Focus
 
-Currently focusing on:
+My DevSecOps focus is on bringing security into the software delivery lifecycle.
 
-- Advanced Azure Infrastructure Architecture.
-- Terraform Module Development and Automation.
-- Enterprise-level CI/CD Pipeline Design.
-- Kubernetes Administration and Deployment.
-- End-to-End DevSecOps Implementation.
-- Cloud Infrastructure Security and Reliability.
+| Security Practice | Purpose |
+|---|---|
+| SAST | Identify security issues in source code |
+| SCA | Identify vulnerable third-party dependencies |
+| DAST | Detect vulnerabilities in running applications |
+| IaC Security | Identify misconfigurations in infrastructure code |
+| Secrets Management | Protect credentials and sensitive information |
+| Pipeline Security | Improve security throughout CI/CD workflows |
+
+---
+
+## 🎯 Engineering Focus
+
+- Designing scalable Azure cloud infrastructure.
+- Automating infrastructure provisioning with Terraform.
+- Building reliable CI/CD pipelines.
+- Improving deployment consistency and repeatability.
+- Containerizing applications using Docker.
+- Understanding and implementing Kubernetes deployments.
+- Integrating security practices into DevOps workflows.
+- Troubleshooting infrastructure and deployment issues.
+- Following Infrastructure as Code and automation best practices.
+
+---
+
+## 📚 Continuous Learning
+
+I believe in continuous improvement through real-world implementation, practical experimentation, technical documentation, and hands-on engineering.
+
+Current areas of deeper exploration:
+
+- Advanced Azure Architecture
+- Terraform Best Practices
+- Kubernetes Administration
+- Advanced DevSecOps Integration
+- Cloud Security and Automation
+- Monitoring and Observability
 
 ---
 
 ## 🤝 Let's Connect
 
+I'm interested in connecting with DevOps engineers, Cloud Architects, DevSecOps professionals, and engineering teams.
+
 - **GitHub:** [@belekarvikas-afk](https://github.com/belekarvikas-afk)
-- **LinkedIn:** [Vikas Belekar](https://www.linkedin.com/in/vikasbelekar)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/vikasbelekar)
 
 ---
 
-⭐ *Building practical solutions, automating infrastructure and continuously improving cloud engineering practices.*
+### Build. Automate. Secure. Deploy. 🚀
+
+*Engineering reliable cloud infrastructure and secure delivery pipelines.*
